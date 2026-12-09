@@ -1,6 +1,4 @@
-# Academic Project Page Template
-
-> **UltraHapSense**
+# UltraHapSense
 
 ### This is the repository for [UltraHapSense](http://ultrahapsense.hcitech.org/).
 
